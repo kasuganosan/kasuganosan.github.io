@@ -1,4 +1,5 @@
 [
+  {"id":"kara-no-shoujo","title":"《殻ノ少女》：一部物哀到极致的悲剧","category":"游戏测评","url":"kara-no-shoujo.html","date":"2026-11-29","image":"img/kara-no-shoujo/figure-01.png","excerpt":"从昭和东京的悬疑氛围写到冬子的悲剧，谈《殻ノ少女》的调查系统、壳与鸟的意象、配乐，以及我打出真结局的经历。","tags":["galgame","殻ノ少女","壳之少女","视觉小说","游戏测评","推理"]},
   {"id":"doujin-nas","title":"基于飞牛NAS的同人志库搭建记录","category":"学术探讨","url":"doujin-nas.html","date":"2026-11-06","image":"img/doujin-nas/figure-02.png","excerpt":"从哔咔收藏夹到 Komga 书架的部署与排错过程","tags":["NAS","飞牛OS","同人志","Komga","Docker","CBZ"]},
   {"id":"hokkaido-winter","title":"北海道を満喫するたび——道央、道东与大雪山旅行记录","category":"人生杂笔","url":"hokkaido-winter.html","date":"2026-10-23","image":"img/hokkaido-winter/cover.webp","excerpt":"冬日再访北海道，从登别、小樽到钏路、川汤温泉与知床，再沿石北本线走向旭川和大雪山，记录雪中的车站、湖海与山野，也补上上一次旅程的遗憾。","tags":["旅行","日本","北海道","游记","冬季","道东","大雪山","铁路"]},
   {"id":"nas","title":"我的diy NAS搭建详细记录","category":"学术探讨","url":"nas.html","date":"2026-09-03","image":"img/nas/nas-01.webp","excerpt":"让一台2014年的联想老电脑重新成为家用 NAS：记录硬件维修与升级、飞牛 OS 安装、公网 IPv6 与 DDNS、HTTPS 远程访问，以及 Docker 和 iCloud 照片备份的折腾过程。","tags":["NAS","DIY","技术","飞牛OS","IPv6","DDNS","Docker","iCloud"]},

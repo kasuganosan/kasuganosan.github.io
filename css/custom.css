@@ -338,6 +338,18 @@ p {
 }
 
 /* Buttons */
+[data-theme="dark"] .home .btn-ghost {
+  color: #171b19;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+[data-theme="dark"] .home .btn-ghost:hover,
+[data-theme="dark"] .home .btn-ghost:focus,
+[data-theme="dark"] .home .btn-ghost:active {
+  color: #171b19;
+  background: #e4c978;
+  border-color: #e4c978;
+}
 .btn,
 .btn-ghost,
 .btn-primary,

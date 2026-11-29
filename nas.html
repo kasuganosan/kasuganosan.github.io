@@ -72,6 +72,7 @@
     <meta name="twitter:description" content="让一台2014年的联想老电脑重新成为家用 NAS：记录硬件维修与升级、飞牛 OS 安装、公网 IPv6 与 DDNS、HTTPS 远程访问，以及 Docker 和 iCloud 照片备份的折腾过程。">
     <meta name="twitter:image" content="https://rokkenshima.fun/img/nas/nas-01.webp">
     <link rel="stylesheet" href="css/nas.css?v=20261030-photo-1">
+    <link rel="stylesheet" href="css/page-poster.css?v=20261030-6">
 </head>
   <body class="nas-page">
     <div id="progress-bar"></div>
@@ -114,13 +115,16 @@
     </header>
     <!-- login modal removed -->
     <main>
-    <section class="background-gray-lightest">
-      <div class="container">
-        <div class="breadcrumbs"><ul class="breadcrumb">
+    <section class="page-poster page-poster--subject-right" style="--poster-edge: #dfb48c; --poster-focus: 62% 20%; --poster-height: clamp(200px, 30vw, 600px);">
+      <div class="poster-stage">
+        <img class="poster-art" src="img/nas/blog.webp" alt="" width="2172" height="724" loading="eager" fetchpriority="high" decoding="async">
+        <div class="poster-copy">
+<div class="breadcrumbs"><ul class="breadcrumb">
           <li><a href="text.html">魔女の蕃茄園</a></li><li>学术探讨</li><li>我的diy NAS搭建详细记录</li>
         </ul></div>
         <h1>我的diy NAS搭建详细记录</h1>
         <p class="lead">——给一台2014年的老电脑一次第二人生</p>
+        </div>
       </div>
     </section>
     <section class="blog-post">
@@ -336,7 +340,32 @@
     <section class="background-gray-lightest section--padding-bottom-small">
       <div class="container">
         <h4 class="text-center text-uppercase margin-bottom">おすすめ</h4>
-        <div class="row related-posts" data-article="nas"></div>
+        <div class="row related-posts">
+          <div class="col-sm-4">
+            <div class="post">
+              <div class="image"><a href="doujin-nas.html"><img src="img/doujin-nas/figure-09.webp" alt="" class="img-responsive" loading="lazy" decoding="async" width="1740" height="1160"></a></div>
+              <h3><a href="doujin-nas.html">基于飞牛NAS的同人志库搭建记录</a></h3>
+              <p class="post__intro">从哔咔收藏夹到 Komga 书架，记录飞牛 NAS 的定时下载、CBZ 归档和连接排错，也整理了缺页修复方案。</p>
+              <p class="read-more"><a href="doujin-nas.html" class="btn btn-ghost">続き読む</a></p>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="post">
+              <div class="image"><a href="A way to create a web for beginners.html"><img src="img/blog14.jpg" alt="" class="img-responsive" loading="lazy" decoding="async" width="1193" height="671"></a></div>
+              <h3><a href="A way to create a web for beginners.html">我的个人博客搭建日记</a></h3>
+              <p class="post__intro">这几天搭建博客的过程不是一帆风顺的，踩了很多坑。后来万幸汲取了先辈的建议</p>
+              <p class="read-more"><a href="A way to create a web for beginners.html" class="btn btn-ghost">続き読む</a></p>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="post">
+              <div class="image"><a href="montyhall.html"><img src="img/blog12.webp" alt="" class="img-responsive" loading="lazy" decoding="async" width="415" height="234"></a></div>
+              <h3><a href="montyhall.html">「うみねこのなく頃に」Episode 8中的Monty Hall问题思考</a></h3>
+              <p class="post__intro">「うみねこのなく頃に」是我特别喜欢的一系列作品，也对我影响特别大</p>
+              <p class="read-more"><a href="montyhall.html" class="btn btn-ghost">続き読む</a></p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 </main>
