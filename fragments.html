@@ -4,9 +4,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>かけらの世界 — うしろみや</title>
-    <meta name="description" content="かけらの世界，右代宮氏的日本旅行照片地图。">
-    <meta property="og:title" content="かけらの世界 · 日本旅行照片地图">
-    <meta property="og:description" content="一张地图，收藏旅途中遇见的风景。">
+    <meta name="description" content="かけらの世界">
+    <meta property="og:title" content="かけらの世界">
+    <meta property="og:description" content="旅は我が身の思い立ち">
     <meta property="og:image" content="img/rokkenshima.webp">
     <meta property="og:url" content="https://rokkenshima.fun/fragments.html">
     <meta property="og:type" content="website">
@@ -69,8 +69,8 @@
               <h1 id="atlas-title" lang="ja">かけらの世界</h1>
             </div>
             <div class="atlas-statistics" aria-label="旅行记录统计">
-              <div><strong id="atlas-place-count">0</strong><span>个地点</span></div>
-              <div><strong id="atlas-photo-count">0</strong><span>张照片</span></div>
+              <div><strong id="atlas-place-count">0</strong><span> サイト</span></div>
+              <div><strong id="atlas-photo-count">0</strong><span>写真</span></div>
             </div>
           </div>
           <div class="atlas-lore" lang="ja">
@@ -79,7 +79,7 @@
           </div>
         </div>
       </section>
-      <section class="atlas-workspace" aria-label="旅行照片地图">
+      <section class="atlas-workspace" aria-label="写真地図">
         <div class="container">
           <div class="atlas-shell">
             <div class="atlas-toolbar">
@@ -93,20 +93,20 @@
                 <button class="atlas-button" data-atlas-province="settsu" data-lat="34.70" data-lng="135.30" data-zoom="10" type="button">摂津</button>
                 <button class="atlas-button" data-atlas-province="sanuki" data-lat="34.25" data-lng="133.98" data-zoom="9" type="button">讃岐</button>
                 <button class="atlas-button" data-atlas-province="iyo" data-lat="33.98" data-lng="132.84" data-zoom="10" type="button">伊予</button>
-                <button class="atlas-button" id="atlas-japan" type="button" title="日本全图" aria-label="日本全图"><i class="fa fa-globe" aria-hidden="true"></i></button>
-                <button class="atlas-button" id="atlas-fit" type="button" title="全部足迹" aria-label="全部足迹" disabled><i class="fa fa-picture-o" aria-hidden="true"></i></button>
+                <button class="atlas-button" id="atlas-japan" type="button" title="日本全図" aria-label="日本全図"><i class="fa fa-globe" aria-hidden="true"></i></button>
+                <button class="atlas-button" id="atlas-fit" type="button" title="全足跡を表示" aria-label="全足跡を表示" disabled><i class="fa fa-picture-o" aria-hidden="true"></i></button>
               </div>
             </div>
-            <form class="atlas-place-search" id="atlas-place-search" role="search" aria-label="搜索日本城市或都道府县">
-              <label for="atlas-place-query" class="sr-only">城市或都道府县</label>
-              <input id="atlas-place-query" type="search" placeholder="搜索城市：足利 / 西宮 / 釧路" autocomplete="off" aria-controls="atlas-place-results" aria-expanded="false">
-              <button class="atlas-button" type="submit">定位</button>
-              <div class="atlas-place-results" id="atlas-place-results" aria-label="地点搜索结果" hidden></div>
+            <form class="atlas-place-search" id="atlas-place-search" role="search" aria-label="都市名・都道府県名で検索">
+              <label for="atlas-place-query" class="sr-only">都道府县</label>
+              <input id="atlas-place-query" type="search" placeholder="検索：足利 / 西宮 / 釧路" autocomplete="off" aria-controls="atlas-place-results" aria-expanded="false">
+              <button class="atlas-button" type="submit">確認</button>
+              <div class="atlas-place-results" id="atlas-place-results" aria-label=" 検索結果" hidden></div>
             </form>
             <div class="atlas-body">
               <div class="atlas-map-wrap">
-                <div id="travel-map" role="region" aria-label="可拖动和缩放的日本旅行地图"></div>
-                <div class="atlas-map-caption">拖动探索 · 滚轮缩放</div>
+                <div id="travel-map" role="region" aria-label="ドラッグとズームができる日本旅行地図"></div>
+                <div class="atlas-map-caption">ドラッグで移動 · ホイールでズーム</div>
               </div>
             </div>
             <p class="atlas-status" id="atlas-status" role="status" hidden></p>
